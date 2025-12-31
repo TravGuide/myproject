@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هدية رأس السنة | محمد لحبيبتي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="mycss.css">
+
+</head>
+
+<body>
+    <!-- خلفيات موسمية -->
+    <div class="seasonal-bg" id="seasonal-bg"></div>
+
+    <!-- مؤشرات التقدم -->
+    <div class="progress-indicator">
+        <div class="progress-dot active" data-page="0"></div>
+        <div class="progress-dot" data-page="1"></div>
+        <div class="progress-dot" data-page="2"></div>
+    </div>
+
+    <!-- الصفحة الأولى - تسجيل الدخول -->
+    <section id="login-page" class="page active">
+        <div class="login-box">
+            <div class="login-header">
+                <h1><i class="fas fa-heart"></i> محمد لحبيبتي</h1>
+                <p>أدخلي الكلمات السحرية لفتح هدية رأس السنة الجديدة</p>
+            </div>
+
+            <div class="login-form">
+                <div class="form-group">
+                    <label for="username"><i class="fas fa-user-circle"></i> من أنا في عين محمد؟</label>
+                    <input type="text" id="username" placeholder="أدخلي الإجابة الصحيحة هنا...">
+                </div>
+
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-lock"></i> كم أحبك؟</label>
+                    <input type="text" id="password" placeholder="أدخلي الإجابة الصحيحة هنا...">
+                </div>
+            </div>
+
+            <button class="login-btn" id="loginBtn">
+                <i class="fas fa-gift"></i> افتحي هديتك
+            </button>
+
+            <div class="error-message" id="errorMessage">
+                <i class="fas fa-exclamation-circle"></i> الإجابات غير صحيحة! حاولي مرة أخرى.
+            </div>
+        </div>
+    </section>
+
+    <!-- الصفحة الثانية - رسالة رأس السنة -->
+    <section id="message-page" class="page">
+        <div class="message-card">
+            <div class="message-header">
+                <h1>كل سنة وأنتِ معايا في</h1>
+                <span class="year">2026</span>
+            </div>
+
+            <div class="message-content">
+                <p>انت نور عيني وكل سنه واحنا مسلمين وملناش علاقه براس السنه بس اقولك كل سنه وانت معايا</p>
+                <p>عايز اقولك حاجه يمكن متتخيلهاش بس انتي أكثر حد لمس قلبي من غير ما يقصد كل مره بتكلم معاكي بحس اني يهرب من تعب الدنيا وأن
+                صوتك هو المكان اللي بستريح فيه بم اني لقيت نفسي فيكي كل تفاصيلك بتخليني اصدق ان . حب حقيقي لسه موجود بحبك لانك مش بس
+                وجودك مريح لا انتي الأمان كله بحبك لانك بتفهميني من غير ما اتكلم بتطمني من غير ما اشرح بحبك لانك دايما السبب في ضحكتي
+                وفي " هدوئي بحبك لانك علمتيني ازاي احس من غير خوف وازاي احب وانا متطمن اني مش هتوجع بحبك لانك بقيتي الحاجة الحياه اللي
+                كنت مستنيها .
+                اللي بتديني معنى لكل يوم عايشه انتي مش عاديه انتي</p>
+            </div>
+
+            <div class="message-footer">
+                <div class="signature">مع كل الحب، محمد ♥</div>
+            </div>
+        </div>
+
+        <button class="next-section-btn" id="goToMediaBtn">
+            <i class="fas fa-music"></i> استمعي لأغنيتنا وشاهدي ذكرياتنا
+        </button>
+    </section>
+
+    <!-- الصفحة الثالثة - الفيديو والصور -->
+    <section id="media-page" class="page">
+        <div class="media-container">
+            <h2 class="section-title"><i class="fas fa-music"></i> أغانينا الخاصة</h2>
+
+            <div class="video-section">
+                <div class="video-wrapper">
+                    <!-- الفيديو الذي طلبته -->
+<iframe data-testid="embed-iframe" style="border-radius:12px"
+    src="https://open.spotify.com/embed/track/5ks7fVLJY4QRlAALIqJfMR?utm_source=generator" width="100%" height="500"
+    frameBorder="0" allowfullscreen=""
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+                <div class="video-info">
+                    <i class="fas fa-heart"></i> الأغنية التي تذكرني بكِ دائماً
+                </div>
+            </div>
+
+            <div class="photos-section">
+                <h2 class="section-title"><i class="fas fa-images"></i> رسائل حب</h2>
+
+                <div class="photos-grid">
+                    <!-- الصورة 1 -->
+                    <div class="photo-card">
+                        <div class="photo-image"
+                            style="background-image: url('mylove1.jpeg');">
+                            <div class="photo-overlay">
+                                <div class="photo-message">أنتِ سبب سعادتي وابتسامتي</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الصورة 2 -->
+                    <div class="photo-card">
+                        <div class="photo-image"
+                            style="background-image: url('mylove2.jpg');">
+                            <div class="photo-overlay">
+                                <div class="photo-message">عايز بوسه زي دي </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الصورة 3 -->
+                    <div class="photo-card">
+                        <div class="photo-image"
+                            style="background-image: url('mylove3.jpg');">
+                            <div class="photo-overlay">
+                                <div class="photo-message">أنتِ نعمة الله في حياتي</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الصورة 4 -->
+                    <div class="photo-card">
+                        <div class="photo-image"
+                            style="background-image: url('mylove4.jpeg');">
+                            <div class="photo-overlay">
+                                <div class="photo-message">عايزين نتصور صوره زي دي</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الصورة 5 -->
+                    <div class="photo-card">
+                        <div class="photo-image"
+                            style="background-image: url('mylove5.webp');">
+                            <div class="photo-overlay">
+                                <div class="photo-message">أحبكِ اليوم وغداً وإلى الأبد</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الصورة 6 -->
+                    <div class="photo-card">
+                        <div class="photo-image"
+                            style="background-image:url('mylove6.jpeg');">
+                            <div class="photo-overlay">
+                                <div class="photo-message">قلبي ينبض باسمكِ</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- أزرار التنقل -->
+    <div class="nav-controls">
+        <button class="nav-btn" id="prevBtn" disabled>
+            <i class="fas fa-arrow-right"></i>
+        </button>
+
+        <div class="page-counter">
+            <span id="currentPage">1</span> / <span id="totalPages">3</span>
+        </div>
+
+        <button class="nav-btn" id="nextBtn">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+    </div>
+
+    <script src="myjava.js"></script>
+</body>
+
+</html> 
